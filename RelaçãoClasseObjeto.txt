@@ -1,0 +1,10 @@
+Comparação com o bolo, todo bolo é feito em uma forma que padrozina seu formato e todo bolo tem um sabor.
+
+A forma é a classe que cria o objeto bolo e o sabor é a caracteristica do bolo, ou seja do objeto.
+
+A classe padrozina o formato de uma estrutura de dados.
+Objeto mantem a padronizaçao da classe e implementa seus valores das propriedades.
+Ele carrega metodos ou funções inteligentes da classe.
+Quando crio um objeto apartir da minha classe isso chama-se instânciar objeto.
+
+Objeto é qualquer coisa que você transporta do mundo para o computador, qualquer coisa que estamos representando .
